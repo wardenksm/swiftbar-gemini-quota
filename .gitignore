@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local runtime / personal data (never commit)
+.gemini_quota.json
+.gemini_target_url.txt
+.gemini_python_bin
+.gemini_chrome_profile/
+*.log
